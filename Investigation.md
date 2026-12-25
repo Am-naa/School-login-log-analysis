@@ -16,9 +16,9 @@ Finding: Checked the log for number of failed attempts,which turn out 10 times f
 
 ### Check Accepted passwords or attempts
 
-Command: (Select-String -Path auth.log -Pattern "Accepteded password").Count
+Command: (Select-String -Path auth.log -Pattern "Accepted password").Count
 
-Otput: '190'
+Output: '190'
 
 Finding: Checked the log file for overall accepted passwords
 
@@ -37,7 +37,7 @@ Command: Select-String -Path auth.log -Pattern "Failed password" |
  Group-Object | Sort-Object Count -Descending
 
 Output: Count 10 , Name 198.51.100.23 , Group {198.51.100.23,198.51.100.23,198.51.100.23...}
-Finding: The authentication log contains repeated failed password attempts from [IP 198.51.100.23], which appeared [10]times during the reviewed period. This pattern may indicate repeated login attempts, but failed attempts alone do not confirm a successful break-in.   
+Finding: The authentication log contains repeated failed password attempts from IP 198.51.100.23, which appeared 10times during the reviewed period. This pattern may indicate repeated login attempts, but failed attempts alone do not confirm a successful break-in.   
 
 ### Checked for whether that IP ever succeeded
 
@@ -60,7 +60,7 @@ Output: Count  Name           Group
            63  192.0.2.12     {192.0.2.12, 192.0.2.12, 192.0.2.12...}
            64  192.0.2.11     {192.0.2.11, 192.0.2.11, 192.0.2.11...}
 
-Finding:  Successful password logins were recorded from 203.113.77 [1] time in the reviewed log. This address is [unfamiliar] based on the expected users and locations. The log entries show successful authentication, but that alone does not establish unauthorized access. Check the associated timestamps and accounts against known activity; if the login is unexpected than that could be possible threat ,and the exact log line for thid successful login is  **Dec 24 09:30:00 school-server sshd[6288]: Accepted password for admin from 203.0.113.77 port 50100 ssh2** 
+Finding:  Successful password logins were recorded from 203.0.113.77 [1] time in the reviewed log. This address is unfamiliar based on the expected users and locations. The log entries show successful authentication, but that alone does not establish unauthorized access. Check the associated timestamps and accounts against known activity; if the login is unexpected than that could be possible threat ,and the exact log line for this successful login is  **Dec 24 09:30:00 school-server sshd[6288]: Accepted password for admin from 203.0.113.77 port 50100 ssh2** 
 
 
 ### Saving the evidence
