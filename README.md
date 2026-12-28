@@ -18,3 +18,29 @@ Open PowerShell in the folder containing `auth.log`, then run the commands shown
 - Unusual successful login: **[203.0.113.77]**, shown in this log line: **[Dec 24 09:30:00 school-server sshd[6288]: Accepted password for admin from 203.0.113.77 port 50100 ssh2]**.
 
 These are findings from the sample data only; they do not establish that a real system was accessed.
+
+### Running and Testing
+
+## Run the log checker
+
+Run these commands in PowerShell from the project folder:
+
+```powershell
+uv run python .\log-checker.py .\auth.log
+uv run python .\log-checker.py .\clean.log
+
+### Error handling test
+
+To check that the script reports an empty log file clearly, run:
+
+```powershell
+uv run python .\log-checker.py .\empty.log
+
+Expected output:
+Error: log file is empty: empty.log
+
+## Check the missing-file error:
+
+uv run python log-checker.py missing.log
+
+Error: log file not found: missing.log

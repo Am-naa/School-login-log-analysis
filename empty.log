@@ -1,0 +1,3 @@
+uv run python .\log-checker.py .\empty.log
+
+Error: log file is empty: empty.log

@@ -1,0 +1,3 @@
+ uv run python log-checker.py clean.log
+ 
+ No failed-login entries with IP addresses found.
