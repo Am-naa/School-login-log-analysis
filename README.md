@@ -24,9 +24,9 @@ These are findings from the sample data only; they do not establish that a real 
 ## Run the log checker
 
 Run these commands in PowerShell from the project folder:
-
-```powershell
+## Test for flagged IP
 uv run python .\log-checker.py .\auth.log
+## Test for clean log
 uv run python .\log-checker.py .\clean.log
 
 ### Error handling test
