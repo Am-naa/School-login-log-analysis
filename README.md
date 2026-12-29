@@ -24,9 +24,9 @@ These are findings from the sample data only; they do not establish that a real 
 ## Run the log checker
 
 Run these commands in PowerShell from the project folder:
-## Test for flagged IP
+
+```powershell
 uv run python .\log-checker.py .\auth.log
-## Test for clean log
 uv run python .\log-checker.py .\clean.log
 
 ### Error handling test
@@ -44,3 +44,8 @@ Error: log file is empty: empty.log
 uv run python log-checker.py missing.log
 
 Error: log file not found: missing.log
+
+
+### Sample asset risks
+
+This is a fictional sample setup for Bright Future School, not a description of a real school. See the [asset and risk register](asset-risk-register.md).
