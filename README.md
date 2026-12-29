@@ -48,4 +48,5 @@ Error: log file not found: missing.log
 
 ### Sample asset risks
 
-This is a fictional sample setup for Bright Future School, not a description of a real school. See the [asset and risk register](asset-risk-register.md).
+This is a fictional sample setup for Bright Future School, not a description of a real school.
+See the [asset and risk register](asset-risk-register.md).
