@@ -17,6 +17,7 @@ First five steps:
 
 Evidence to keep: Report and timeline; laptop description and last-known information; access review and actions taken; original authentication logs and log-checker output; relevant records of subsequent access or changes.
 
-Who to notify: School administration and School IT/admin. School administration should coordinate any further notification if records may have been exposed.
+Who to notify: School administration and School IT/admin. School administration should coordinate any further 
+notification if records may have been exposed.
 
 Log-checker check: It can flag an IP with five or more failed-password entries in the supplied authentication log. It cannot establish that the laptop was used, locate it, or detect a successful sign-in.
